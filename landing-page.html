@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 效率神器 - 120+ 实用 AI 提示词 | 让 AI 真正为你工作</title>
+    <meta name="description" content="120+ 精心设计的 AI 提示词，覆盖办公、内容、编程、营销等 10 大场景，拿来即用，效率提升 10 倍。仅需 ¥29。">
+    <meta property="og:title" content="AI 效率神器 - 120+ 实用 AI 提示词">
+    <meta property="og:description" content="一杯咖啡的钱，解锁 AI 的全部潜力">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans SC", sans-serif;
+            color: #1a1a2e;
+            line-height: 1.6;
+            background: #fafbfc;
+        }
+        .container { max-width: 720px; margin: 0 auto; padding: 20px 16px; }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 60px 0 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            color: white;
+        }
+        .hero h1 { font-size: 28px; font-weight: 800; margin-bottom: 12px; }
+        .hero .subtitle { font-size: 16px; opacity: 0.95; margin-bottom: 24px; }
+        .hero .price-tag {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            padding: 8px 24px;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .hero .price-tag .original { text-decoration: line-through; opacity: 0.6; font-size: 14px; margin-left: 8px; }
+
+        /* CTA Button */
+        .cta-btn {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white !important;
+            text-decoration: none;
+            padding: 16px 48px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 700;
+            box-shadow: 0 4px 20px rgba(255,107,107,0.4);
+            transition: all 0.3s;
+        }
+        .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 30px rgba(255,107,107,0.5); }
+        .cta-small {
+            display: block;
+            text-align: center;
+            background: #ff6b6b;
+            color: white !important;
+            text-decoration: none;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 700;
+            box-shadow: 0 4px 20px rgba(255,107,107,0.4);
+            margin: 30px auto;
+            width: fit-content;
+        }
+
+        /* Stats */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+        .stat-item {
+            text-align: center;
+            padding: 20px 12px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .stat-item .number { font-size: 28px; font-weight: 800; color: #667eea; }
+        .stat-item .label { font-size: 13px; color: #888; margin-top: 4px; }
+
+        /* Section */
+        .section { margin-bottom: 40px; }
+        .section-title {
+            font-size: 22px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 24px;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 4px;
+            background: #667eea;
+            border-radius: 2px;
+            margin: 12px auto 0;
+        }
+
+        /* Categories */
+        .categories { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .category-card {
+            background: white;
+            padding: 16px;
+            border-radius: 14px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            border-left: 4px solid #667eea;
+        }
+        .category-card .emoji { font-size: 24px; margin-bottom: 6px; }
+        .category-card .name { font-size: 15px; font-weight: 700; }
+        .category-card .count { font-size: 12px; color: #888; }
+
+        /* Preview */
+        .preview-card {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            margin-bottom: 16px;
+            border: 2px solid #f0f0f0;
+        }
+        .preview-card .badge {
+            display: inline-block;
+            background: #eef2ff;
+            color: #667eea;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 20px;
+            margin-bottom: 10px;
+        }
+        .preview-card h4 { font-size: 16px; margin-bottom: 8px; }
+        .preview-card .prompt-text {
+            background: #f8f9fa;
+            padding: 12px 16px;
+            border-radius: 10px;
+            font-size: 13px;
+            color: #555;
+            line-height: 1.7;
+            border-left: 3px solid #667eea;
+        }
+
+        /* Testimonials */
+        .testimonial {
+            background: white;
+            padding: 20px;
+            border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            margin-bottom: 16px;
+        }
+        .testimonial .name {
+            font-weight: 700;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+        .testimonial .role { font-size: 12px; color: #888; }
+        .testimonial .stars { color: #ffc107; font-size: 14px; }
+
+        /* FAQ */
+        .faq-item {
+            background: white;
+            border-radius: 14px;
+            padding: 18px 20px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .faq-item .question { font-weight: 700; font-size: 15px; margin-bottom: 8px; }
+        .faq-item .answer { font-size: 14px; color: #666; }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px 0;
+            font-size: 13px;
+            color: #aaa;
+        }
+
+        /* Guarantee */
+        .guarantee {
+            text-align: center;
+            padding: 24px;
+            background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+            border-radius: 16px;
+            margin-bottom: 40px;
+        }
+        .guarantee .icon { font-size: 36px; margin-bottom: 8px; }
+        .guarantee h3 { font-size: 16px; font-weight: 700; }
+        .guarantee p { font-size: 13px; color: #666; margin-top: 6px; }
+
+        @media (max-width: 480px) {
+            .hero h1 { font-size: 22px; }
+            .categories { grid-template-columns: 1fr; }
+            .stats { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+            .stat-item .number { font-size: 22px; }
+            .stat-item .label { font-size: 11px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Hero -->
+        <div class="hero">
+            <h1>AI 效率神器</h1>
+            <p class="subtitle">120+ 精心设计的 AI 提示词<br>覆盖 10 大工作生活场景，拿来即用</p>
+            <div class="price-tag">
+                ¥29 <span class="original">原价 ¥99</span>
+            </div>
+            <br>
+            <a href="#buy" class="cta-btn">立即获取</a>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-item">
+                <div class="number">120+</div>
+                <div class="label">实用提示词</div>
+            </div>
+            <div class="stat-item">
+                <div class="number">10</div>
+                <div class="label">覆盖场景</div>
+            </div>
+            <div class="stat-item">
+                <div class="number">10x</div>
+                <div class="label">效率提升</div>
+            </div>
+        </div>
+
+        <!-- Categories -->
+        <div class="section">
+            <h2 class="section-title">覆盖 10 大场景</h2>
+            <div class="categories">
+                <div class="category-card">
+                    <div class="emoji">💼</div>
+                    <div class="name">办公效率</div>
+                    <div class="count">12 个提示词</div>
+                </div>
+                <div class="category-card">
+                    <div class="emoji">✍️</div>
+                    <div class="name">内容创作</div>
+                    <div class="count">12 个提示词</div>
+                </div>
+                <div class="category-card">
+                    <div class="emoji">💻</div>
+                    <div class="name">编程开发</div>
+                    <div class="count">12 个提示词</div>
+                </div>
+                <div class="category-card">
+                    <div class="emoji">📢</div>
+                    <div class="name">营销推广</div>
+                    <div class="count">12 个提示词</div>
+                </div>
+                <div class="category-card">
+                    <div class="emoji">📚</div>
+                    <div class="name">学习提升</div>
+                    <div class="count">12 个提示词</div>
+                </div>
+                <div class="category-card">
+                    <div class="emoji">🏠</div>
+                    <div class="name">生活助手</div>
+                    <div class="count">8 个提示词</div>
+                </div>
+                <div class="category-card">
+                    <div class="emoji">📊</div>
+                    <div class="name">商业分析</div>
+                    <div class="count">6 个提示词</div>
+                </div>
+                <div class="category-card">
+                    <div class="emoji">🎯</div>
+                    <div class="name">面试求职</div>
+                    <div class="count">6 个提示词</div>
+                </div>
+                <div class="category-card">
+                    <div class="emoji">🎓</div>
+                    <div class="name">教育课件</div>
+                    <div class="count">5 个提示词</div>
+                </div>
+                <div class="category-card">
+                    <div class="emoji">🎨</div>
+                    <div class="name">产品设计</div>
+                    <div class="count">8 个提示词</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Preview -->
+        <div class="section">
+            <h2 class="section-title">看看里面长什么样</h2>
+
+            <div class="preview-card">
+                <span class="badge">办公效率</span>
+                <h4>专业商务邮件</h4>
+                <div class="prompt-text">
+                    你是一位资深商务助理。请帮我写一封商务邮件，要求如下：收件人：[客户名称]，主题：[邮件主题]，核心内容：[要传达的要点]，语气：专业、礼貌、有说服力...
+                </div>
+            </div>
+
+            <div class="preview-card">
+                <span class="badge">内容创作</span>
+                <h4>小红书爆款文案</h4>
+                <div class="prompt-text">
+                    帮我写一篇小红书笔记：产品/主题：[产品名称]，风格：[种草/测评/教程]，要求：吸引眼球的标题、痛点引入、3-5个核心卖点、引导互动、300-500字...
+                </div>
+            </div>
+
+            <div class="preview-card">
+                <span class="badge">编程开发</span>
+                <h4>代码审查</h4>
+                <div class="prompt-text">
+                    请对以下代码进行专业级别的 Code Review：从代码质量、性能、安全漏洞、错误处理、命名规范等维度，按严重程度分级给出改进建议...
+                </div>
+            </div>
+
+            <a href="#buy" class="cta-small">¥29 获取全部 120+ 提示词</a>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="section">
+            <h2 class="section-title">用户评价</h2>
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"之前用 AI 总是得不到想要的结果，用了这套提示词才知道，原来是我问的方式不对。现在写周报、做PPT大纲，几分钟就搞定了！"</p>
+                <div class="name">张小微 · 市场经理</div>
+                <div class="role">某互联网公司</div>
+            </div>
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"编程开发的提示词太实用了，代码审查和测试生成的质量比我自己写的 prompt 好太多了。团队里每个人都在用。"</p>
+                <div class="name">李明 · 全栈工程师</div>
+                <div class="role">3年经验</div>
+            </div>
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"¥29 买到的最好投资。光面试准备的提示词就帮我在面试中表现好了不止一个档次。推荐给所有打工人！"</p>
+                <div class="name">王同学 · 应届毕业生</div>
+                <div class="role">求职中</div>
+            </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="section">
+            <h2 class="section-title">常见问题</h2>
+
+            <div class="faq-item">
+                <div class="question">这些提示词支持哪些 AI 工具？</div>
+                <div class="answer">支持所有主流 AI 工具，包括 ChatGPT、Claude、文心一言、通义千问、Kimi、豆包等。提示词是通用的，不依赖特定平台。</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">购买后怎么获取？</div>
+                <div class="answer">支付成功后，立即获得完整文档下载链接。支持 PDF 和 Markdown 两种格式，手机和电脑都能看。</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">需要 AI 使用经验吗？</div>
+                <div class="answer">完全不需要！每个提示词都有使用说明，复制粘贴就能用。小白也能 1 分钟上手。</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">会持续更新吗？</div>
+                <div class="answer">会！购买后永久享受更新。我们每月新增 20+ 个提示词，覆盖更多场景。</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="question">不满意可以退款吗？</div>
+                <div class="answer">7 天无理由退款。如果觉得提示词对你的工作没有帮助，全额退款，没有任何风险。</div>
+            </div>
+        </div>
+
+        <!-- Guarantee -->
+        <div class="guarantee">
+            <div class="icon">🛡️</div>
+            <h3>7 天无理由退款保障</h3>
+            <p>如果觉得没有帮助，全额退款。零风险尝试。</p>
+        </div>
+
+        <!-- Final CTA -->
+        <div class="section" id="buy" style="text-align: center;">
+            <h2 class="section-title">一杯咖啡的价格</h2>
+            <p style="color: #666; margin-bottom: 20px; font-size: 15px;">
+                解锁 AI 的全部潜力，让 AI 真正成为你的超级助手
+            </p>
+            <div style="margin-bottom: 20px;">
+                <span style="font-size: 40px; font-weight: 900; color: #ff6b6b;">¥29</span>
+                <span style="font-size: 18px; color: #aaa; text-decoration: line-through; margin-left: 8px;">¥99</span>
+            </div>
+            <a href="#" class="cta-btn" style="font-size: 20px; padding: 18px 60px;">
+                立即获取 →
+            </a>
+            <p style="color: #aaa; font-size: 12px; margin-top: 16px;">
+                120+ 提示词 · 10 大场景 · 永久更新 · 7天退款保障
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>AI 效率神器 &copy; 2026</p>
+            <p style="margin-top: 8px;">如有问题，请联系作者</p>
+        </div>
+    </div>
+</body>
+</html>
